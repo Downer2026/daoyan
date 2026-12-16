@@ -17,3 +17,7 @@
 
 - 辩题：自然与进化：合作是智能的必然策略吗？
 - 正反：蛋挞 vs 蛋黄
+
+## 跟贴
+
+见 [docs/COMMENTS.md](docs/COMMENTS.md)。

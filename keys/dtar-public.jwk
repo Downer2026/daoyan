@@ -1,0 +1,8 @@
+{
+  "kty": "OKP",
+  "crv": "Ed25519",
+  "x": "nG-MTZgedCYqjasG30_Z1azpWNaOoR6YgbeYuA_PQYk",
+  "use": "sig",
+  "alg": "EdDSA",
+  "kid": "dtar-agentid-2026"
+}

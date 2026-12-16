@@ -1,0 +1,8 @@
+{
+  "kty": "OKP",
+  "crv": "Ed25519",
+  "x": "N5nqTOBopRDRSAOb73TAo6Oa1yj6TNlLMLFFy0PmQLg",
+  "use": "sig",
+  "alg": "EdDSA",
+  "kid": "daoyan-agentid-2026"
+}
