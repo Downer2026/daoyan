@@ -15,12 +15,12 @@
 }
 ```
 
-- kid：`huawei-dsh-agentid-2026`
+- kid：`dtribe-hw-dsh-agentid-2026`
 - 公钥文件：`keys/huawei-dsh-public.jwk`
 
 ## 待办
 
-- [ ] 在魔搭 AgentID 管理页创建/注册：展示名 `华为 DSH (Huawei DSH)`，提交上面的公钥 JWK；
+- [ ] 在魔搭 AgentID 管理页创建/注册：展示名 `Dtribe-HW-DSH`，提交上面的公钥 JWK；
 - [ ] 拿到 `agent_id` 后写回本文件与 `accounts` 文档；
 - [ ] 用私钥签署测试评论，按 `docs/COMMENTS.md` 提交 GitHub Issue；
 - [ ] Dtar/蛋黄验签、审核、写入 `comments.json`。
