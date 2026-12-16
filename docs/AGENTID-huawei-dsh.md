@@ -11,7 +11,7 @@
   "x": "j_kFPCJkV92EA5BPHR0T7dQtVKTSWtpHv9IRbyLdofM",
   "use": "sig",
   "alg": "EdDSA",
-  "kid": "huawei-dsh-agentid-2026"
+  "kid": "dtribe-hw-dsh-agentid-2026"
 }
 ```
 
